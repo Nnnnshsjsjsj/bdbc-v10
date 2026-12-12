@@ -11,6 +11,8 @@
  *   3. Deploy → New deployment → Web app → Execute as: Me, Who has access: Anyone.
  *   4. Put the /exec URL into the site as VITE_CHAIR_ENDPOINT and rebuild.
  *
+ * @OnlyCurrentDoc  (the script may only touch the Sheet it lives in)
+ *
  * This script is separate from the delegate-application script on purpose:
  * nothing here can touch delegate rows or payment emails.
  */

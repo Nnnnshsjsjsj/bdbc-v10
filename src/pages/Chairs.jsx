@@ -22,6 +22,7 @@ const EMPTY = {
   committee1: '', committee2: '', flexible: '', attend: '',
   motivation: '', topic: '', scenario: '', anythingElse: '',
 }
+const ROOM_SM = new Set(['gallery/2025/crisis-simulation', 'gallery/2026/business-track', 'gallery/2026/committee-vote', 'gallery/2026/committee-session', 'gallery/2026/delegate-speaking'])
 const LIMITS = { motivation: 200, topic: 350, scenario: 150, anythingElse: 150 }
 const DRAFT = 'bdbc-chair-draft'
 const words = (s) => (s.trim() ? s.trim().split(/\s+/).length : 0)
@@ -226,13 +227,15 @@ export default function Chairs() {
                 type="button"
                 onClick={() => pickRoom(c)}
                 aria-pressed={f.committee1 === c.formValue}
-                className="room group relative flex h-full w-full flex-col justify-between gap-10 px-[clamp(1.1rem,2vw,2rem)] py-8 text-left lg:min-h-[21rem] lg:py-10"
-                style={{ background: c.bg, color: c.fg }}
+                className="room group relative isolate flex h-full min-h-[15rem] w-full flex-col justify-between gap-10 overflow-hidden bg-ink px-[clamp(1.1rem,2vw,2rem)] py-8 text-left text-white lg:min-h-[30rem] lg:py-10"
                 data-cursor="Chair"
               >
+                <img src={img(c.img, ROOM_SM.has(c.img) ? 'sm' : undefined)} alt="" loading="lazy" className={`absolute inset-0 -z-20 h-full w-full object-cover transition-[transform,filter] duration-700 group-hover:scale-105 ${f.committee1 && f.committee1 !== c.formValue ? 'grayscale' : ''}`} />
+                <span className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/45 to-ink/30 transition-opacity duration-500 group-hover:opacity-80" aria-hidden="true" />
+                <span className="absolute inset-x-0 top-0 h-1.5" style={{ background: c.bg }} aria-hidden="true" />
                 <span className="flex items-start justify-between">
                   <span className="display text-6xl lg:text-7xl">{c.no}</span>
-                  <span className={`label rounded-full border border-current px-3 py-1.5 text-[0.6rem] transition-opacity duration-300 ${f.committee1 === c.formValue ? 'opacity-100' : 'opacity-0'}`}>Your 1st choice</span>
+                  <span className={`label rounded-full bg-white px-3 py-1.5 text-[0.6rem] text-ink transition-opacity duration-300 ${f.committee1 === c.formValue ? 'opacity-100' : 'opacity-0'}`}>Your 1st choice</span>
                 </span>
                 <span>
                   <span className="display block text-3xl leading-[0.9] lg:text-[clamp(1.6rem,2.2vw,2.4rem)]">{c.short}</span>
@@ -380,7 +383,7 @@ export default function Chairs() {
                     </fieldset>
                     <Chips label="2nd choice" name="committee2" options={COMMITTEES.filter((c) => c.formValue !== f.committee1).map((c) => c.formValue)} value={f.committee2} onChange={set} />
                     <Chips label="If both are taken, would you chair another committee?" name="flexible" options={CHAIR_OPTIONS.flexible} value={f.flexible} onChange={set} />
-                    <Chips label="Can you be in Belgrade in person for all three days?" name="attend" options={CHAIR_OPTIONS.yesNo} value={f.attend} onChange={set} hint="BDBC 2027 takes place at the end of February 2027. Exact dates will be announced." />
+                    <Chips label="Can you be in Belgrade in person for all three days?" name="attend" options={CHAIR_OPTIONS.yesNo} value={f.attend} onChange={set} hint="BDBC 2027 takes place at the start of March 2027. Exact dates will be announced." />
                   </>
                 )}
 

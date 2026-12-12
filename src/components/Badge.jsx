@@ -44,7 +44,7 @@ export default function Badge({ name = 'Your Name Here', country = 'Your Country
           <div className="mx-auto my-5 h-px w-4/5 bg-ink/15" />
           <p className="label text-muted">{role}</p>
           <p className="mt-2 text-lg font-semibold">{country}</p>
-          <p className="label mt-6 inline-block rounded-md bg-paper px-3 py-2 text-[0.62rem] text-muted">Belgrade · Feb 2027</p>
+          <p className="label mt-6 inline-block rounded-md bg-paper px-3 py-2 text-[0.62rem] text-muted">Belgrade · Mar 2027</p>
           <div className="badge__shine" aria-hidden="true" />
         </div>
       </div>

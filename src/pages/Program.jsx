@@ -53,7 +53,7 @@ export default function Program() {
             </article>
           ))}
           <p className="mt-20 max-w-3xl border-l-2 border-crimson pl-6 text-muted" data-fade>
-            This timetable follows the day-by-day structure of the BDBC 2026 edition. BDBC 2027 takes place at the end of February 2027 — exact dates and any schedule changes will be announced closer to the conference.
+            This timetable follows the day-by-day structure of the BDBC 2026 edition. BDBC 2027 takes place at the start of March 2027 — exact dates and any schedule changes will be announced closer to the conference.
           </p>
         </div>
       </section>

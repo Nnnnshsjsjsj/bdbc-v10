@@ -46,7 +46,7 @@ function Hero() {
       <div data-hero-copy className="wrap flex h-full flex-col justify-end pb-8 pt-28 md:pb-10">
         <p className="label mb-5 flex items-center gap-3 text-white/85 md:mb-7" data-fade>
           <span className="h-2 w-2 rounded-full bg-crimson" />
-          Belgrade · End of February 2027
+          Belgrade · Start of March 2027
         </p>
         <div className="relative [container-type:inline-size]">
           <Lines as="h1" className="display whitespace-nowrap text-[14.6cqw]" lines={['Lead the debate.', 'Close the deal.']} />

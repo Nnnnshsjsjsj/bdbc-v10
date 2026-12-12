@@ -537,19 +537,6 @@ dialog::backdrop {
     transform: translateY(22px);
   }
 }
-.room::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: #fff;
-  opacity: 0;
-  transition: opacity 0.35s;
-  pointer-events: none;
-}
-.room:hover::after,
-.room:focus-visible::after {
-  opacity: 0.1;
-}
 .room-card {
   border-color: color-mix(in oklab, var(--color-ink) 22%, transparent);
 }
