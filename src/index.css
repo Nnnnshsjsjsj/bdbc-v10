@@ -526,3 +526,47 @@ dialog::backdrop {
     transform: none;
   }
 }
+
+/* ---------- Chair application ---------- */
+.step-in {
+  animation: step-in 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes step-in {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+}
+.room::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  opacity: 0;
+  transition: opacity 0.35s;
+  pointer-events: none;
+}
+.room:hover::after,
+.room:focus-visible::after {
+  opacity: 0.1;
+}
+.room-card {
+  border-color: color-mix(in oklab, var(--color-ink) 22%, transparent);
+}
+.room-card:hover {
+  border-color: var(--room, var(--color-ink));
+}
+.room-card:has(input:focus-visible) {
+  outline: 2px solid var(--color-crimson);
+  outline-offset: 3px;
+}
+textarea.essay {
+  border: 1px solid color-mix(in oklab, var(--color-ink) 22%, transparent);
+  background: #fff;
+  padding: 1rem 1.1rem;
+  line-height: 1.55;
+}
+textarea.essay:focus {
+  border-color: var(--color-crimson);
+  box-shadow: 0 0 0 1px var(--color-crimson);
+}

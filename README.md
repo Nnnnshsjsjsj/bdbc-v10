@@ -26,6 +26,10 @@ Deploy to a preview URL first, submit one test application, and check the Sheet 
 
 `.env` holds `VITE_FORM_ENDPOINT`, the same Google Apps Script web app v9 posts to. `src/pages/Apply.jsx` sends the same JSON as v9 (same field names, same option strings, `formType: 'application'`), and the contact form sends `formType: 'contact'`. The Apps Script and the Sheet need no changes.
 
+## Chair applications
+
+`/chairs` (`src/pages/Chairs.jsx`) is the chair application: four parts, word limits, answers saved in the browser until sent. It posts `formType: 'chair'` to its own Apps Script, `VITE_CHAIR_ENDPOINT`, which writes to a separate Sheet. The script is in `apps-script/chair-applications.gs` with set-up steps at the top. Until `VITE_CHAIR_ENDPOINT` is set the form tells applicants it is not switched on and keeps their answers. Questions and options are in `CHAIR_OPTIONS` (`src/lib/data.js`); Mir's chair lines are the `CHAIR_*` lists in `src/lib/mirLines.js`.
+
 ## Where things are
 
 - `src/lib/data.js` holds the site copy, carried over word for word from v9.

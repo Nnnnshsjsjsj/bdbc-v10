@@ -4,7 +4,7 @@ import { asset } from '../lib/util'
 
 // The delegate pass from the original home page, hanging on its lanyard.
 // It swings toward the pointer; name and country can be filled in live.
-export default function Badge({ name = 'Your Name Here', country = 'Your Country Awaits', swing = true, className = '' }) {
+export default function Badge({ name = 'Your Name Here', country = 'Your Country Awaits', role = 'Delegate', swing = true, className = '' }) {
   const stage = useRef(null)
   const badge = useRef(null)
   useEffect(() => {
@@ -42,7 +42,7 @@ export default function Badge({ name = 'Your Name Here', country = 'Your Country
             {name}
           </p>
           <div className="mx-auto my-5 h-px w-4/5 bg-ink/15" />
-          <p className="label text-muted">Delegate</p>
+          <p className="label text-muted">{role}</p>
           <p className="mt-2 text-lg font-semibold">{country}</p>
           <p className="label mt-6 inline-block rounded-md bg-paper px-3 py-2 text-[0.62rem] text-muted">Belgrade · Feb 2027</p>
           <div className="badge__shine" aria-hidden="true" />

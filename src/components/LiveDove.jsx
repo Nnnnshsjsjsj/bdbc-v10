@@ -423,7 +423,7 @@ export default function LiveDove() {
 
       if (!reduced) y += Math.sin(now * 2.4) * (3 + 4 * s.excite) - s.scrollV * 6
 
-      if (pathRef.current === '/apply' && !reduced && now - lastDance > 9 && !s.moves.length && !s.flight) {
+      if ((pathRef.current === '/apply' || pathRef.current === '/chairs') && !reduced && now - lastDance > 9 && !s.moves.length && !s.flight) {
         lastDance = now
         addMove(['dance', 'hop', 'spin', 'wiggle'][(Math.random() * 4) | 0])
       }

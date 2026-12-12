@@ -19,6 +19,7 @@ export default function Home() {
       <Rooms />
       <Discover />
       <Awards />
+      <ChairsWanted />
       <Seat />
       <Sponsors />
     </>
@@ -357,6 +358,29 @@ function Awards() {
             </li>
           ))}
         </ul>
+      </div>
+    </section>
+  )
+}
+
+/* ---------- Chairs wanted ---------- */
+function ChairsWanted() {
+  return (
+    <section data-dove-say="home-chairs" className="on-light bg-sun text-ink">
+      <div className="wrap grid items-end gap-10 py-20 md:grid-cols-[1.6fr_1fr] md:py-28">
+        <div>
+          <Eyebrow className="mb-8">Chair applications are open</Eyebrow>
+          <Lines className="display t-lg" lines={['Don’t want a seat?', 'Take the chair.']} />
+          <p className="lede mt-8 max-w-xl text-ink/80" data-fade>
+            Five committees need someone at the front of the room. Apply to chair BDBC 2027.
+          </p>
+        </div>
+        <div className="md:justify-self-end" data-fade>
+          <Link to="/chairs" className="btn bg-ink text-white before:bg-white hover:text-ink" data-cursor="Chair">
+            <span>Apply to chair</span>
+            <span className="dot" aria-hidden="true" />
+          </Link>
+        </div>
       </div>
     </section>
   )

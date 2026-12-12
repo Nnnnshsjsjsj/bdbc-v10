@@ -17,6 +17,7 @@ export const PAGES = [
   ['/recognition', 'Recognition', 'gallery/2026/guest-visit', '#c08f1c', '#07152b'],
   ['/why-bdbc', 'Why BDBC', 'gallery/2026/delegate-speaking', '#152a7c', '#ffffff'],
   ['/gallery', 'Gallery', 'gallery/2025/flag-tradition', '#8f1a22', '#ffffff'],
+  ['/chairs', 'Chair BDBC', 'gallery/2026/committee-vote', '#07152b', '#ffffff'],
   ['/contact', 'Contact', 'gallery/2026/networking', '#0b4c3a', '#ffffff'],
 ]
 export const pageColour = (path) => {
@@ -251,6 +252,20 @@ export const GALLERY = [
   ['2025', 'gallery/2025/delegates-row', 'Front row between sessions'],
   ['2025', 'gallery/2025/between-sessions', 'A light moment between sessions'],
 ].map(([year, src, caption]) => ({ year, src, caption }))
+
+// Chair application (/chairs)
+export const CHAIR_OPTIONS = {
+  education: ['High School', 'University', 'Graduated / Employed'],
+  timesChaired: ['Never, this would be my first', '1–2 times', '3–5 times', '6 or more'],
+  delegateConfs: ['0–2', '3–5', '6–10', 'More than 10'],
+  yesNo: ['Yes', 'No'],
+  flexible: ['Yes, put me where I’m needed', 'Only my two choices'],
+}
+export const CHAIR_DUTIES = [
+  ['Run the room', 'You open the session, keep the speakers’ list moving and apply the rules of procedure, so that every delegate gets the floor and nobody takes all of it.'],
+  ['Shape the debate', 'You know the topic better than anyone at the table. Before and during the conference you point delegates towards the questions that actually matter.'],
+  ['Choose the winners', 'Chairs award Best Delegate, Best Speaker and Honourable Mention in each committee. Three days of watching closely, then one hard decision.'],
+]
 
 export const FORM_OPTIONS = {
   education: ['Elementary School', 'High School', 'University', 'Employed', 'Other'],

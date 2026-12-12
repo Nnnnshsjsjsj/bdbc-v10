@@ -18,6 +18,7 @@ import WhyBdbc from './pages/WhyBdbc'
 import Gallery from './pages/Gallery'
 import Contact from './pages/Contact'
 import Apply from './pages/Apply'
+import Chairs from './pages/Chairs'
 import { Privacy, Terms } from './pages/Legal'
 
 const PAGES = {
@@ -31,6 +32,7 @@ const PAGES = {
   '/gallery': Gallery,
   '/contact': Contact,
   '/apply': Apply,
+  '/chairs': Chairs,
   '/privacy': Privacy,
   '/terms': Terms,
 }

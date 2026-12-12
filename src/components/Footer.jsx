@@ -26,6 +26,7 @@ export default function Footer() {
               ['/recognition', 'Recognition'],
               ['/gallery', 'Gallery'],
               ['/apply', 'Apply Now'],
+              ['/chairs', 'Chair Applications'],
             ].map(([to, l]) => (
               <li key={to}>
                 <Link to={to} className="ulink">

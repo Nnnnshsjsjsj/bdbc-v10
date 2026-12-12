@@ -126,6 +126,12 @@ export default function Apply() {
               <p className="mt-3 text-muted">
                 Fields marked <span className="text-crimson">*</span> are required.
               </p>
+              <p className="mt-2 text-muted">
+                Want to chair a committee instead?{' '}
+                <Link to="/chairs" className="ulink text-ink">
+                  Chair applications →
+                </Link>
+              </p>
             </div>
 
             <div className="grid gap-10 sm:grid-cols-2">

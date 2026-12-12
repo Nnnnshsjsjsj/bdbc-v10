@@ -8,9 +8,15 @@ const ENDPOINT = import.meta.env.VITE_FORM_ENDPOINT
 // create real rows in the Sheet.
 export const CAN_SUBMIT = !HASH_MODE && !!ENDPOINT
 
+// Chair applications go to their own Apps Script and their own Sheet
+// (apps-script/chair-applications.gs), so the delegate pipeline is untouched.
+const CHAIR_ENDPOINT = import.meta.env.VITE_CHAIR_ENDPOINT
+export const CAN_SUBMIT_CHAIR = !HASH_MODE && !!CHAIR_ENDPOINT
+
 export async function postForm(payload) {
-  if (!CAN_SUBMIT) throw new Error('preview')
-  await fetch(ENDPOINT, {
+  const chair = payload.formType === 'chair'
+  if (chair ? !CAN_SUBMIT_CHAIR : !CAN_SUBMIT) throw new Error(HASH_MODE ? 'preview' : 'offline')
+  await fetch(chair ? CHAIR_ENDPOINT : ENDPOINT, {
     method: 'POST',
     mode: 'no-cors',
     headers: { 'Content-Type': 'text/plain' },

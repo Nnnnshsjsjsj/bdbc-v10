@@ -20,6 +20,11 @@ export const ARRIVE = {
   '/why-bdbc': ['Why BDBC? Honestly, the dove alone is worth it.', 'First conference? I was nervous too. Then I learned to fly.'],
   '/gallery': ['Two editions of photos. Zero doves. I’ve filed a complaint.', 'Spot the dove: 0 found. Next year I’m in the front row.'],
   '/contact': ['Write to them. Don’t send a carrier pigeon. Pigeons are unreliable.', 'They reply faster than I fly. Usually.'],
+  '/chairs': [
+    'Chair applications! I applied too. They said “no birds on the dais”.',
+    'So you want the gavel. Bold. I respect it.',
+    'Chairs get a gavel. I get crumbs. One of us negotiated badly.',
+  ],
   '/apply': ['Point of order: you’re about to make a great decision.', 'Let’s do this. I’ll cheer you on, very loudly, in bird.'],
   '/privacy': ['Privacy policy. I read it. I’m the only one. Hi.'],
   '/terms': ['Terms of participation. Rule zero: be nice to the dove.'],
@@ -51,6 +56,11 @@ export const IDLE = {
     'My wings are getting tired. Kidding. They’re majestic.',
   ],
   '/apply': ['Take your time. I’ve rehearsed my celebration dance.', 'No pressure. But I already bought confetti.'],
+  '/chairs': [
+    'Take your time. A good chair never rushes a speaker. Or a form.',
+    'Your answers save themselves. Unlike delegates’ working papers.',
+    'I’m timing you. Kidding. Chairs time people. I just hover.',
+  ],
   '/committees': ['Can’t decide? Pick the one with the best snacks.'],
   '/gallery': ['Still looking for me in the photos? Me too.'],
 }
@@ -85,6 +95,9 @@ export const SECTIONS = {
   'program-day3': 'Closing ceremony: awards, speeches, and me crying in the corner.',
   'impact-food': '300 kilograms. Do you know how many breadcrumbs that is? I do.',
   'why-compare': 'BDBC vs a typical MUN. Typical MUNs don’t have me. Case closed.',
+  'home-chairs': 'Chairs wanted. Must own a firm voice. Gavel provided.',
+  'chairs-duties': 'Three duties. A fourth, unofficial: feed the dove.',
+  'chairs-rooms': 'Five rooms, five daises. I’ve sat on all of them. Briefly.',
   'recognition-partners': 'Our sponsors. I’d sponsor too, but I’m paid in crumbs.',
 }
 
@@ -121,5 +134,53 @@ export const PAYMENT = {
 }
 export const PROGRESS = { 1: 'Great start!', 5: 'Keep going! You’re doing great.', 9: 'Look at you, filling in forms like a diplomat.', 12: 'Almost there!' }
 export const SUBMITTED = 'You’re in! I’m not crying, you’re crying.'
+
+
+// ---------- Chair application (/chairs) ----------
+// Once per field when you click into it
+export const CHAIR_FIELD = {
+  fullName: 'Full name, please. “The Honourable Chair” comes later.',
+  dateOfBirth: 'Age is just a number. Mine is classified.',
+  email: 'Personal email. School servers eat our messages like I eat crumbs.',
+  phone: 'Phone number. I’d call, but, you know. Wings.',
+  countryCity: 'Where are you flying in from? I mean travelling. You people travel.',
+  institution: 'Where do you study? I’m self-taught. It shows.',
+  chairExperience: 'First time chairing? Say so. Everyone’s first gavel is a little shaky.',
+  otherExperience: 'Ran a club? Sold lemonade? Led a group project alone? It all counts.',
+  motivation: '“I like the gavel” is honest. Maybe add a second reason.',
+  topic: 'Pitch a topic you’d happily argue about for three days. That’s the job.',
+  scenario: 'Decorum, delegates! Sorry. I’ve always wanted to say that.',
+  anythingElse: 'Anything else? Hidden talents? Bread recommendations?',
+}
+// Picking a first-choice committee to chair
+export const CHAIR_COMMITTEE_PICK = {
+  'Security Crisis Committee': 'Chairing Security Crisis! You’ll age five years in three days. Worth it.',
+  'Business Committee': 'Chairing Business! Order in the boardroom.',
+  'ECOSOC — Economic and Social Council': 'Chairing ECOSOC! A classic. Bring a very large speakers’ list.',
+  'ASEAN Economic Community Council': 'Chairing ASEAN! Consensus is the whole point. Good luck.',
+  'Model European Council': 'Chairing the European Council! 27 opinions, one gavel.',
+}
+// How many times they have chaired
+export const CHAIR_TIMES = {
+  'Never, this would be my first': 'A first-timer! I was one too. Look at me now. Hovering.',
+  '1–2 times': 'Chaired before! So you know where the gavel goes.',
+  '3–5 times': 'A veteran. The delegates won’t know what hit them. The gavel, probably.',
+  '6 or more': 'Six or more?! Should I be calling you “Your Excellency”?',
+}
+export const CHAIR_FLEX = {
+  'Yes, put me where I’m needed': 'Flexible! The Secretariat just smiled. I felt it.',
+  'Only my two choices': 'Knows what they want. Very chair-like.',
+}
+export const CHAIR_ATTEND = { Yes: 'All three days! I’ll save you the good chair.', No: 'Hmm. Tell them why in the last box, they’re reasonable people.' }
+// Moving to the next part of the form (index of the part you arrive at)
+export const CHAIR_STEP = [
+  'Back to the roll call. I’ll take attendance: you, present.',
+  'Part two. The record. Brag responsibly.',
+  'Part three. Pick your room. I can’t help. I love them all equally.',
+  'Last part. The floor is yours. No time limit, but there is a word limit.',
+]
+export const CHAIR_TOO_LONG = 'Point of order: that’s over the word limit. Trim it, honourable chair.'
+export const CHAIR_MISSING = 'Motion denied: something on this page is still empty.'
+export const CHAIR_SUBMITTED = 'Application in! Motion to celebrate? Seconded. Passed unanimously.'
 
 export const pick = (list) => list[Math.floor(Math.random() * list.length)]

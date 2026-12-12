@@ -88,7 +88,7 @@ export default function Nav() {
             {PAGES.map(([to, label], i) => (
               <li key={to} className="border-t border-current/20 first:border-t-0">
                 <Link to={to} onMouseEnter={() => setHover(i)} onFocus={() => setHover(i)} className="group flex items-baseline gap-5 py-1" aria-current={path === to ? 'page' : undefined}>
-                  <span data-m className="ln display text-[min(13vw,7.4svh)] md:text-[min(6.2vw,7.4svh)]">
+                  <span data-m className="ln display text-[min(13vw,6.7svh)] md:text-[min(6.2vw,6.7svh)]">
                     <span className={`inline-flex items-baseline gap-4 transition-[opacity,transform] duration-300 group-hover:translate-x-3 ${hover === i ? 'opacity-100' : 'opacity-45'}`}>
                       {label}
                       {path === to && <span className="serif-it text-[0.45em] normal-case">you are here</span>}

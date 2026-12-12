@@ -3,7 +3,7 @@ import { createContext, useContext, useEffect, useState, useCallback } from 'rea
 // Production uses real paths (/about). The review build (VITE_PREVIEW=1) runs
 // where only plain hashes work, so there /about becomes #about.
 export const HASH_MODE = import.meta.env.VITE_PREVIEW === '1'
-const REDIRECTS = { '/agenda': '/program' }
+const REDIRECTS = { '/agenda': '/program', '/chair': '/chairs', '/chairing': '/chairs' }
 
 function readPath() {
   if (HASH_MODE) {
